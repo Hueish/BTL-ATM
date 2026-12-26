@@ -1,0 +1,29 @@
+Connecting to host 192.168.20.10, port 5201
+[  5] local 192.168.10.10 port 57740 connected to 192.168.20.10 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec  64.9 MBytes   544 Mbits/sec   64   1.37 MBytes       
+[  5]   1.00-2.00   sec  57.5 MBytes   482 Mbits/sec    0   1.50 MBytes       
+[  5]   2.00-3.00   sec  60.0 MBytes   503 Mbits/sec    0   1.62 MBytes       
+[  5]   3.00-4.00   sec  60.0 MBytes   503 Mbits/sec    0   1.70 MBytes       
+[  5]   4.00-5.00   sec  60.0 MBytes   503 Mbits/sec    5   1.25 MBytes       
+[  5]   5.00-6.00   sec  62.5 MBytes   524 Mbits/sec    0   1.33 MBytes       
+[  5]   6.00-7.00   sec  62.5 MBytes   524 Mbits/sec    0   1.39 MBytes       
+[  5]   7.00-8.00   sec  62.5 MBytes   524 Mbits/sec    0   1.43 MBytes       
+[  5]   8.00-9.00   sec  62.5 MBytes   524 Mbits/sec    0   1.46 MBytes       
+[  5]   9.00-10.00  sec  58.8 MBytes   493 Mbits/sec    0   1.47 MBytes       
+[  5]  10.00-11.00  sec  60.0 MBytes   503 Mbits/sec    0   1.48 MBytes       
+[  5]  11.00-12.00  sec  62.5 MBytes   524 Mbits/sec    0   1.48 MBytes       
+[  5]  12.00-13.00  sec  62.5 MBytes   524 Mbits/sec    0   1.48 MBytes       
+[  5]  13.00-14.00  sec  62.5 MBytes   524 Mbits/sec    0   1.50 MBytes       
+[  5]  14.00-15.00  sec  63.8 MBytes   535 Mbits/sec    0   1.53 MBytes       
+[  5]  15.00-16.00  sec  62.5 MBytes   524 Mbits/sec    0   1.56 MBytes       
+[  5]  16.00-17.00  sec  61.2 MBytes   514 Mbits/sec    0   1.59 MBytes       
+[  5]  17.00-18.00  sec  15.0 MBytes   126 Mbits/sec    1   1.35 KBytes       
+[  5]  18.00-19.00  sec  0.00 Bytes  0.00 bits/sec    1   1.62 MBytes       
+[  5]  19.00-20.00  sec  0.00 Bytes  0.00 bits/sec    0   1.62 MBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-20.00  sec  1.04 GBytes   445 Mbits/sec   71             sender
+[  5]   0.00-20.26  sec  1.03 GBytes   439 Mbits/sec                  receiver
+
+iperf Done.
